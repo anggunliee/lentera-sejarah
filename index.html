@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lentera Sejarah | Beranda</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Koneksi ke CSS -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="main-frame">
+        <aside class="sidebar-kiri">
+            <img src="logo-lentera.jpg" alt="Logo" class="logo-website">
+            <h1>Lentera Sejarah</h1>
+            <p class="tagline">Ensiklopedia digital masa kini.</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="kategori.html">Kategori</a></li>
+                    <li><a href="about.html">Tentang Kami</a></li>
+                </ul>
+            </nav>
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Cari tokoh...">
+            </div>
+        </aside>
+
+        <main class="konten-kanan">
+            <h2>Daftar Tokoh</h2>
+            <div id="grid-tokoh" class="grid-container">
+                <!-- Data akan dimuat otomatis oleh index.js -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Koneksi ke JavaScript -->
+    <script src="index.js"></script>
+</body>
+</html>

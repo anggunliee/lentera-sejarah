@@ -1,0 +1,88 @@
+/* Import Font */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { 
+    font-family: 'Plus Jakarta Sans', sans-serif; 
+    background: #f8f7f4; 
+    color: #2d2926; 
+}
+
+.main-frame { display: flex; min-height: 100vh; }
+
+/* Sidebar */
+.sidebar-kiri {
+    width: 280px;
+    background: linear-gradient(135deg, #3e2723 0%, #2a1a17 100%);
+    color: #fff;
+    padding: 40px 30px;
+    position: fixed;
+    height: 100%;
+}
+
+.logo-website { width: 80px; margin-bottom: 20px; }
+.sidebar-kiri h1 { font-family: 'Playfair Display', serif; font-size: 22px; margin-bottom: 40px; color: #eecfa1; }
+.sidebar-kiri nav ul li { margin-bottom: 20px; list-style: none; }
+.sidebar-kiri nav ul li a { color: #a1887f; text-decoration: none; font-size: 15px; transition: 0.3s; }
+.sidebar-kiri nav ul li a:hover { color: #fff; border-bottom: 2px solid #eecfa1; }
+
+/* Konten Kanan - Diperbaiki agar konten selalu di tengah */
+.konten-kanan { 
+    margin-left: 280px; 
+    padding: 60px; 
+    width: calc(100% - 280px); 
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Memastikan isi (grid atau detail) di tengah secara horizontal */
+    background-image: radial-gradient(#e0dcdc 1px, transparent 1px);
+    background-size: 30px 30px;
+}
+
+/* Grid Kartu - Disesuaikan agar bisa diletakkan di tengah */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px; /* Membatasi lebar grid agar tidak terlalu melebar */
+}
+
+.card-tokoh {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 25px;
+    border: 1px solid rgba(255,255,255,0.3);
+    transition: 0.4s;
+    text-align: center;
+}
+
+.card-tokoh:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.08); }
+
+.card-tokoh img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.btn-detail {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #3e2723;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+#search-input {
+    width: 100%;
+    max-width: 500px;
+    padding: 15px 25px;
+    border: 2px solid #ddd;
+    border-radius: 50px;
+    margin-bottom: 40px;
+}

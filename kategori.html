@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kategori Tokoh | Lentera Sejarah</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="kategori.css">
+</head>
+<body>
+
+    <div class="main-frame">
+        <aside class="sidebar-kiri">
+            <img src="logo-lentera.jpg" alt="Logo" class="logo-website">
+            <h1>Lentera Sejarah</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="kategori.html">Kategori</a></li>
+                    <li><a href="about.html">Tentang Kami</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="konten-kanan">
+            <h2>Pilih Kategori Tokoh</h2>
+            
+            <div class="filter-container" style="margin-bottom: 30px;">
+                <button class="btn-filter" onclick="filterKategori('Semua')">Semua</button>
+                <button class="btn-filter" onclick="filterKategori('Tokoh Nasional')">Nasional</button>
+                <button class="btn-filter" onclick="filterKategori('Ilmuwan')">Ilmuwan</button>
+                <button class="btn-filter" onclick="filterKategori('Pemimpin')">Pemimpin</button>
+                <button class="btn-filter" onclick="filterKategori('Sastrawan')">Sastrawan</button>
+                <button class="btn-filter" onclick="filterKategori('Tokoh Dunia')">Tokoh Dunia</button>
+            </div>
+
+            <div id="grid-tokoh" class="grid-container">
+                </div>
+        </main>
+    </div>
+
+    <script src="kategori.js"></script>
+</body>
+</html>

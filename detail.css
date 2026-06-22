@@ -1,0 +1,55 @@
+/* Container Utama untuk Detail */
+.detail-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(15px);
+    padding: 50px;
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+/* Foto Tokoh di Halaman Detail */
+.foto-detail {
+    width: 100%;
+    height: 400px;
+    object-fit: contain; /* Mengubah cover menjadi contain */
+    background-color: #fdfdfd; /* Opsional: tambah warna latar jika ada ruang kosong */
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+
+/* Tipografi */
+.detail-container h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: #3e2723;
+    margin-bottom: 20px;
+}
+
+.detail-container p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #4a4a4a;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* Tombol Kembali */
+.btn-kembali {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 25px;
+    background: #eecfa1;
+    color: #3e2723;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-kembali:hover {
+    background: #3e2723;
+    color: #fff;
+}
